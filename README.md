@@ -1,16 +1,9 @@
 
-<!--
-  YARA'S GITHUB PROFILE
-  Theme: Cyber Pastel
-  #F0E5E8 — Soft pink
-  #B9A7DB — Lavender
-  #83C9C3 — Mint
-  #40334F — Deep aubergine
--->
+<!-- YARA'S GITHUB PROFILE | CYBER PASTEL -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:F0E5E8,50:B9A7DB,100:83C9C3&height=190&section=header&text=Yara%20Shamsudheen&fontSize=42&fontColor=40334F&fontAlignY=38&desc=Building%20ideas%20into%20reality.&descAlignY=58&descSize=16&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:F0E5E8,50:B9A7DB,100:83C9C3&height=190&section=header&text=YARA.&fontSize=55&fontColor=40334F&fontAlignY=45&desc=Building%20ideas%20into%20reality.&descAlignY=65&descSize=16&fontFamily=Playfair%20Display&animation=fadeIn" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=1000&color=B9A7DB&center=true&vCenter=true&width=550&lines=Mathematics+%26+Technology;Python+Developer+in+Progress;Exploring+Artificial+Intelligence;Creating+things+with+purpose" />
 
@@ -81,7 +74,7 @@ An interactive Python learning game combining programming exercises with game-ba
 
 <div align="center">
 
-<img width="95%" src="https://github-readme-stats.vercel.app/api?username=yuh24-yaz&show_icons=true&rank_icon=github&bg_color=40334F&title_color=B9A7DB&text_color=F0E5E8&icon_color=83C9C3&border_color=40334F&hide_border=false" />
+<img width="95%" src="https://github-readme-stats.vercel.app/api?username=yuh24-yaz&show_icons=true&rank_icon=github&bg_color=40334F&title_color=B9A7DB&text_color=F0E5E8&icon_color=83C9C3&border_color=40334F" />
 
 <br/><br/>
 
@@ -109,8 +102,7 @@ An interactive Python learning game combining programming exercises with game-ba
 
 ### Thanks for stopping by!
 
-https://capsule-render.vercel.app/api?type=waving&color=0:F0E5E8,50:B9A7DB,100:83C9C3&height=190&section=header&text=YARA.&fontSize=55&fontColor=40334F&fontAlignY=45&desc=Building%20ideas%20into%20reality.&descAlignY=65&descSize=16&font=Playfair+Display&animation=fadeIn
-
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:83C9C3,50:B9A7DB,100:F0E5E8&height=100&section=footer" />
 
 <sub>Made with curiosity, creativity, and a little bit of code.</sub>
 
