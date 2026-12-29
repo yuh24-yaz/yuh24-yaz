@@ -27,11 +27,11 @@ I'm interested in things that don't quite belong together: mathematics, music, p
 
 I enjoy exploring how things work, experimenting with new concepts, and making things that are useful (or just interesting).
 
-- ∑ Interested in mathematics and computational thinking.
-- 🐍 Exploring Python and application development.
-- ✳ Experimenting with AI and automation.
-- 🎹 Musician, singer-songwriter, and occasional content creator.
-- 🌱 Usually working on more than one idea at a time.
+- Interested in mathematics and computational thinking.
+- Exploring Python and application development.
+- Experimenting with AI and automation.
+- Musician, singer-songwriter, and occasional content creator.
+- Usually working on more than one idea at a time.
 
 ---
 
