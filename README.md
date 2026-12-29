@@ -1,42 +1,54 @@
 
-<!-- YARA'S GITHUB PROFILE | CYBER PASTEL -->
+<!-- YARA'S GITHUB PROFILE -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:F0E5E8,50:B9A7DB,100:83C9C3&height=190&section=header&text=YARA.&fontSize=55&fontColor=40334F&fontAlignY=45&desc=Building%20ideas%20into%20reality.&descAlignY=65&descSize=16&fontFamily=Playfair%20Display&animation=fadeIn" />
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=1000&color=B9A7DB&center=true&vCenter=true&width=550&lines=Mathematics+%26+Technology;Python+Developer+in+Progress;Exploring+Artificial+Intelligence;Creating+things+with+purpose" />
+<img src="./banner.webp" width="100%" alt="Yara's floral lavender banner"/>
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-40334F?style=for-the-badge&logo=github&logoColor=F0E5E8)](https://github.com/yuh24-yaz)
-[![Repositories](https://img.shields.io/badge/Explore-Projects-B9A7DB?style=for-the-badge&logo=github&logoColor=40334F)](https://github.com/yuh24-yaz?tab=repositories)
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=1200&color=806B88&center=true&vCenter=true&width=550&lines=somewhere+between+logic+and+creativity;exploring+mathematics+and+technology;making+things%2C+breaking+things%2C+learning" />
+
+<br/><br/>
+
+[![GitHub](https://img.shields.io/badge/GitHub-211626?style=flat-square&logo=github&logoColor=E3CCF6)](https://github.com/yuh24-yaz)
+[![Projects](https://img.shields.io/badge/Projects-E3CCF6?style=flat-square&logo=github&logoColor=211626)](https://github.com/yuh24-yaz?tab=repositories)
 
 </div>
 
 ---
 
-## ♡ A little about me
+<div align="center">
 
-Hi! I'm **Yara**, a student interested in the intersection of mathematics, technology, and creativity.
+## a little about me
 
-I enjoy taking ideas and turning them into something tangible, whether that's an application, an experiment, or a project that solves a real-world problem.
+</div>
+
+Hi, I'm **Yara**!
+
+I'm interested in things that don't quite belong together: mathematics, music, programming, and the occasional idea that turns into a project.
+
+I enjoy exploring how things work, experimenting with new concepts, and making things that are useful (or just interesting).
 
 - ∑ Interested in mathematics and computational thinking.
-- 🐍 Building applications with Python.
-- ✳ Exploring artificial intelligence and automation.
-- 🎮 Interested in interactive learning experiences.
-- 🌱 Constantly experimenting, learning, and building.
+- 🐍 Exploring Python and application development.
+- ✳ Experimenting with AI and automation.
+- 🎹 Musician, singer-songwriter, and occasional content creator.
+- 🌱 Usually working on more than one idea at a time.
 
 ---
 
-## ✿ My tech stack
-
 <div align="center">
 
-### Languages
+## things i work with
 
-<img src="https://skillicons.dev/icons?i=python,html,css,js" />
+*An ever-growing collection.*
+
+<br/>
+
+### Languages & Development
+
+<img src="https://skillicons.dev/icons?i=python,html,css" />
 
 ### Frameworks & Tools
 
@@ -46,64 +58,91 @@ I enjoy taking ideas and turning them into something tangible, whether that's an
 
 ---
 
-## ✧ Things I've been building
-
 <div align="center">
 
-<a href="https://github.com/yuh24-yaz/ReSort-AI">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=yuh24-yaz&repo=ReSort-AI&bg_color=40334F&title_color=B9A7DB&text_color=F0E5E8&icon_color=83C9C3&border_color=40334F" />
-</a>
+## things i've been making
+
+*Some ideas that made it out of my notes app.*
 
 </div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ### ♻️ ReSort AI
 
 An AI-powered waste-sorting prototype developed during a hackathon.
 
-### ◈ Flowy — In progress
+[View project →](https://github.com/yuh24-yaz/ReSort-AI)
+
+</td>
+<td width="50%" valign="top">
+
+### ◈ Flowy
 
 A small-business operations platform designed to bring everyday business management into one place.
 
-### 🎮 PieGame — In progress
+*Currently developing.*
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🎮 PieGame
 
 An interactive Python learning game combining programming exercises with game-based progression.
 
----
+*Currently developing.*
 
-## ⌘ GitHub analytics
+</td>
+<td width="50%" valign="top">
+
+### ♪ Other experiments
+
+Small projects, prototypes, experiments, and ideas that I'm still figuring out.
+
+*More coming soon.*
+
+</td>
+</tr>
+</table>
+
+---
 
 <div align="center">
 
-<img width="95%" src="https://github-readme-stats.vercel.app/api?username=yuh24-yaz&show_icons=true&rank_icon=github&bg_color=40334F&title_color=B9A7DB&text_color=F0E5E8&icon_color=83C9C3&border_color=40334F" />
+## github, lately
+
+<br/>
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=yuh24-yaz&show_icons=true&hide_border=true&bg_color=E3CCF6&title_color=211626&text_color=493B50&icon_color=806B88&ring_color=806B88" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yuh24-yaz&layout=compact&hide_border=true&bg_color=E3CCF6&title_color=211626&text_color=493B50&icon_color=806B88" />
 
 <br/><br/>
 
-<img width="95%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yuh24-yaz&layout=compact&langs_count=8&bg_color=40334F&title_color=B9A7DB&text_color=F0E5E8&icon_color=83C9C3&border_color=40334F" />
-
-<br/><br/>
-
-<img width="95%" src="https://streak-stats.demolab.com?user=yuh24-yaz&background=40334F&ring=83C9C3&fire=B9A7DB&currStreakLabel=F0E5E8&sideLabels=F0E5E8&currStreakNum=83C9C3&sideNums=B9A7DB&dates=B9A7DB&hide_border=true" />
+<img width="95%" src="https://streak-stats.demolab.com?user=yuh24-yaz&hide_border=true&background=E3CCF6&ring=806B88&fire=493B50&currStreakLabel=211626&sideLabels=493B50&currStreakNum=211626&sideNums=493B50&dates=806B88" />
 
 </div>
 
 ---
 
-## ✦ Contribution garden
-
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/yuh24-yaz/yuh24-yaz/output/github-contribution-grid-snake.svg" width="100%" />
+## a little contribution garden
 
-</div>
+<br/>
 
----
+<img src="https://raw.githubusercontent.com/yuh24-yaz/yuh24-yaz/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub contribution snake"/>
 
-<div align="center">
+<br/><br/>
 
-### Thanks for stopping by!
+*still learning, still making things, still figuring it out.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:83C9C3,50:B9A7DB,100:F0E5E8&height=100&section=footer" />
+<br/>
 
-<sub>Made with curiosity, creativity, and a little bit of code.</sub>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E3CCF6,100:FFFFFF&height=100&section=footer" />
 
 </div>
