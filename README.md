@@ -109,7 +109,8 @@ An interactive Python learning game combining programming exercises with game-ba
 
 ### Thanks for stopping by!
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:83C9C3,50:B9A7DB,100:F0E5E8&height=100&section=footer" />
+https://capsule-render.vercel.app/api?type=waving&color=0:F0E5E8,50:B9A7DB,100:83C9C3&height=190&section=header&text=YARA.&fontSize=55&fontColor=40334F&fontAlignY=45&desc=Building%20ideas%20into%20reality.&descAlignY=65&descSize=16&font=Playfair+Display&animation=fadeIn
+
 
 <sub>Made with curiosity, creativity, and a little bit of code.</sub>
 
