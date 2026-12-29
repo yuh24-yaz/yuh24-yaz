@@ -1,8 +1,7 @@
 
 <div align="center">
 
-<!-- YOUR CUSTOM CANVA BANNER -->
-<img src="./banner.webp" width="100%" alt="Yara's floral lavender banner"/>
+<!<img src="./Mint%20White%20and%20Black%20Elegant%20Welcome%20Twitter%20_%20X%20Header.png" width="100%" alt="Yara's floral lavender banner"/>
 
 <br/>
 
