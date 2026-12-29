@@ -1,8 +1,6 @@
 
 <div align="center">
-
-<!<img src="./Mint%20White%20and%20Black%20Elegant%20Welcome%20Twitter%20_%20X%20Header.png" width="100%" alt="Yara's floral lavender banner"/>
-
+<img src="./Mint%20White%20and%20Black%20Elegant%20Welcome%20Twitter%20_%20X%20Header.png" width="100%" alt="Yara's floral lavender banner"/>
 <br/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Montserrat&size=16&duration=3000&pause=1200&color=806B88&center=true&vCenter=true&width=550&lines=somewhere+between+logic+and+creativity;exploring+mathematics+and+technology;making+things%2C+breaking+things%2C+learning" />
