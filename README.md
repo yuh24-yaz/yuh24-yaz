@@ -1,18 +1,18 @@
 
-<!-- YARA'S GITHUB PROFILE -->
-
 <div align="center">
 
+<!-- YOUR CUSTOM CANVA BANNER -->
 <img src="./banner.webp" width="100%" alt="Yara's floral lavender banner"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=1200&color=806B88&center=true&vCenter=true&width=550&lines=somewhere+between+logic+and+creativity;exploring+mathematics+and+technology;making+things%2C+breaking+things%2C+learning" />
+<img src="https://readme-typing-svg.demolab.com?font=Montserrat&size=16&duration=3000&pause=1200&color=806B88&center=true&vCenter=true&width=550&lines=somewhere+between+logic+and+creativity;exploring+mathematics+and+technology;making+things%2C+breaking+things%2C+learning" />
 
 <br/><br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-211626?style=flat-square&logo=github&logoColor=E3CCF6)](https://github.com/yuh24-yaz)
-[![Projects](https://img.shields.io/badge/Projects-E3CCF6?style=flat-square&logo=github&logoColor=211626)](https://github.com/yuh24-yaz?tab=repositories)
+<a href="https://github.com/yuh24-yaz?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE%20MY%20PROJECTS-E3CCF6?style=for-the-badge&logo=github&logoColor=211626" />
+</a>
 
 </div>
 
@@ -46,11 +46,11 @@ I enjoy exploring how things work, experimenting with new concepts, and making t
 
 <br/>
 
-### Languages & Development
+### Languages
 
 <img src="https://skillicons.dev/icons?i=python,html,css" />
 
-### Frameworks & Tools
+### Frameworks & tools
 
 <img src="https://skillicons.dev/icons?i=flask,streamlit,git,github,vscode" />
 
@@ -74,7 +74,7 @@ I enjoy exploring how things work, experimenting with new concepts, and making t
 
 An AI-powered waste-sorting prototype developed during a hackathon.
 
-[View project →](https://github.com/yuh24-yaz/ReSort-AI)
+[Explore project →](https://github.com/yuh24-yaz/ReSort-AI)
 
 </td>
 <td width="50%" valign="top">
@@ -117,7 +117,7 @@ Small projects, prototypes, experiments, and ideas that I'm still figuring out.
 
 <br/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=yuh24-yaz&show_icons=true&hide_border=true&bg_color=E3CCF6&title_color=211626&text_color=493B50&icon_color=806B88&ring_color=806B88" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=yuh24-yaz&show_icons=true&hide_border=true&bg_color=E3CCF6&title_color=211626&text_color=493B50&icon_color=806B88" />
 
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yuh24-yaz&layout=compact&hide_border=true&bg_color=E3CCF6&title_color=211626&text_color=493B50&icon_color=806B88" />
 
